@@ -61,7 +61,6 @@ To develop a centralized web application that enables students to manage their j
 | CSS | User interface styling |
 | Vite | Frontend development and build tool |
 | Git & GitHub | Version control and project hosting |
-| Code0 | AI-assisted development |
 
 ## 🏗️ Application Architecture
 
@@ -277,50 +276,6 @@ Screenshots of the completed application are included below.
 
 
 
-## 🤖 AI-Assisted Development – Code0
-
-Code0, the VS Code AI development extension recommended by Frigga Cloud Labs, was used as part of the development workflow.
-
-The following section documents specific Code0-assisted development activities, independent verification, and outcomes.
-
-**Development Activity 1: To be documented**
-
-- Task performed:
-- How Code0 helped:
-- Independent verification:
-- Final outcome:
-
-**Development Activity 2: To be documented**
-
-- Task performed:
-- How Code0 helped:
-- Independent verification:
-- Final outcome:
-
-**Development Activity 3: To be documented**
-
-- Task performed:
-- How Code0 helped:
-- Independent verification:
-- Final outcome:
-
-**Additional activities (if applicable):**
-
-**Development Activity 4:**
-
-- Task performed:
-- How Code0 helped:
-- Independent verification:
-- Final outcome:
-
-**Development Activity 5:**
-
-- Task performed:
-- How Code0 helped:
-- Independent verification:
-- Final outcome:
-
-*Note: These activities must describe actual Code0 usage during development. The assistance received, independent verification, and outcomes should be documented accurately.*
 
 ## 🚀 Future Enhancements
 
