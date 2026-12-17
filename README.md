@@ -1,89 +1,38 @@
 # CareerTrack – Student Job Application Tracker
 
-A full-stack MERN application designed to help students manage job and internship applications, track recruitment progress, and organize their application information in one centralized platform.
+CareerTrack is a MERN Stack web application designed to help students manage and track their job and internship applications in one centralized platform.
 
----
+It allows users to organize application details, monitor recruitment progress, manage interview information, and view application statistics through a dashboard.
 
-## 📌 Project Overview
+## 🚀 Features
 
-CareerTrack is a Student Job Application Tracker developed using the MERN Stack (MongoDB, Express.js, React.js, and Node.js).
-
-Students often apply to multiple companies for internships and full-time opportunities. Managing application details and tracking recruitment progress across different companies can become difficult.
-
-CareerTrack provides a centralized platform where students can add, view, update, delete, search, and filter their job applications while monitoring their recruitment progress through an interactive dashboard.
-
-## 🎯 Project Objective
-
-To develop a centralized web application that enables students to manage their job and internship applications, monitor recruitment progress, and organize application information efficiently.
-
-## ✨ Features and Functionality
-
-### 1. Dashboard
-- View the total number of job applications.
-- Track applications by recruitment status.
-- Monitor Applied, Interview, Selected, and Rejected applications.
-- View recently added applications.
-- Get an overview of recruitment progress.
-
-### 2. Application Management
-- Add new job and internship applications.
-- View complete application details.
-- Edit existing application information.
-- Delete applications.
-- Store company and job-related information.
-
-### 3. Search and Filtering
-- Search applications.
-- Filter applications based on available application criteria.
-- Easily find and manage specific job applications.
-
-### 4. Interview Tracking
-- Track application progress through different recruitment statuses.
-- Monitor interview opportunities.
-- Identify selected and rejected applications.
-- View recruitment status through dashboard statistics.
-
-### 5. MongoDB Data Management
-- Store application information in MongoDB.
-- Retrieve application records through backend APIs.
-- Update and delete stored application records.
-- Maintain application data through database integration.
+- **Dashboard:** View total applications, Applied, Interview, Selected, and Rejected statistics.
+- **Application Management:** Add, view, edit, and delete job applications.
+- **Search and Filtering:** Search applications by company name, job role, or location. Filter by application status and job type.
+- **Interview Tracking:** Add, view, edit, and delete interview records for applications.
+- **Application Details:** View complete information about individual applications.
+- **Pagination:** Navigate through application records.
+- **MongoDB Integration:** Store and manage application information in MongoDB.
+- **Responsive UI:** Organized layout with reusable React components.
 
 ## 🛠️ Technologies Used
 
 | Technology | Purpose |
 |---|---|
+| React.js | Frontend user interface |
+| Node.js | Backend runtime |
+| Express.js | REST API development |
 | MongoDB | Database |
-| Express.js | Backend framework |
-| React.js | Frontend library |
-| Node.js | JavaScript runtime |
-| Axios | API communication |
-| CSS | User interface styling |
+| Mongoose | MongoDB object modeling |
+| Axios | Frontend API communication |
+| React Router | Frontend navigation |
 | Vite | Frontend development and build tool |
-| Git & GitHub | Version control and project hosting |
+| CSS | Styling and responsive layouts |
+| Code0 | AI-assisted development review |
 
-## 🏗️ Application Architecture
+## 🏗️ Project Architecture
 
-CareerTrack follows a client-server architecture using the MERN Stack.
-
-```text
-             CareerTrack
-                  |
-       +----------+----------+
-       |                     |
-    Frontend              Backend
-    React.js              Node.js
-       |                     |
-       |                  Express.js
-       |                     |
-       +------ REST APIs ----+
-                             |
-                          MongoDB
-                             |
-                     Application Data
-```
-
-### Project Structure
+CareerTrack follows the MERN stack architecture.
 
 ```text
 CareerTrack/
@@ -91,24 +40,18 @@ CareerTrack/
 ├── backend/
 │   ├── config/
 │   │   └── db.js
-│   │
 │   ├── controllers/
 │   │   ├── applicationController.js
 │   │   └── dashboardController.js
-│   │
 │   ├── models/
 │   │   └── Application.js
-│   │
 │   ├── routes/
 │   │   ├── applicationRoutes.js
 │   │   └── dashboardRoutes.js
-│   │
 │   ├── server.js
-│   ├── package.json
-│   └── .gitignore
+│   └── package.json
 │
 ├── frontend/
-│   ├── public/
 │   ├── src/
 │   │   ├── assets/
 │   │   ├── components/
@@ -116,13 +59,10 @@ CareerTrack/
 │   │   │   ├── Navbar.jsx
 │   │   │   ├── Sidebar.jsx
 │   │   │   └── StatCard.jsx
-│   │   │
 │   │   ├── context/
 │   │   │   └── ApplicationContext.jsx
-│   │   │
 │   │   ├── layouts/
 │   │   │   └── MainLayout.jsx
-│   │   │
 │   │   ├── pages/
 │   │   │   ├── AddApplication.jsx
 │   │   │   ├── ApplicationDetails.jsx
@@ -130,71 +70,64 @@ CareerTrack/
 │   │   │   ├── Dashboard.jsx
 │   │   │   ├── EditApplication.jsx
 │   │   │   └── NotFound.jsx
-│   │   │
 │   │   ├── services/
 │   │   │   └── api.js
-│   │   │
 │   │   ├── App.jsx
 │   │   ├── App.css
 │   │   ├── index.css
 │   │   └── main.jsx
-│   │
 │   ├── package.json
 │   └── vite.config.js
 │
 └── README.md
 ```
 
+### Application Data Flow
+
+1. The user interacts with the React frontend.
+2. React components use the Application Context to manage application data and operations.
+3. Axios sends HTTP requests to the Express backend.
+4. Express routes direct requests to the appropriate controllers.
+5. Controllers use Mongoose to interact with MongoDB.
+6. MongoDB returns the requested data or operation result.
+7. The backend sends a JSON response to the frontend.
+8. React updates the interface based on the response.
+
 ## ⚙️ Installation and Setup
 
 ### Prerequisites
 
-Make sure the following tools are installed:
+Make sure the following are installed:
 
 - Node.js
 - npm
 - MongoDB (local installation or MongoDB Atlas account)
 - Git
-- Visual Studio Code
 
 ### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/Krishna3334/CareerTrack.git
-```
-
-Navigate into the project directory:
-
-```bash
 cd CareerTrack
 ```
 
 ### 2. Backend Setup
 
-Navigate to the backend folder:
-
 ```bash
 cd backend
-```
-
-Install dependencies:
-
-```bash
 npm install
 ```
 
-Create a `.env` file inside the backend folder and configure the environment variables according to the backend configuration.
-
-Example:
+Create a `.env` file inside the `backend` folder:
 
 ```env
 PORT=5000
 MONGO_URI=your_mongodb_connection_string
 ```
 
-Replace the MongoDB placeholder with your actual connection string. Never commit your `.env` file or expose database credentials publicly.
+Replace the MongoDB connection string with your own connection string.
 
-Start the backend server:
+Start the backend:
 
 ```bash
 npm run dev
@@ -202,44 +135,23 @@ npm run dev
 
 ### 3. Frontend Setup
 
-Open another terminal and navigate to the frontend folder:
+Open another terminal:
 
 ```bash
 cd frontend
-```
-
-Install dependencies:
-
-```bash
 npm install
-```
-
-Start the frontend development server:
-
-```bash
 npm run dev
 ```
 
-Open the local URL displayed by Vite in your browser.
+The Vite development server will display the local frontend URL in the terminal.
 
-**Note:** Ensure the backend API base URL configured in `frontend/src/services/api.js` points to the running backend server. Adjust the example environment variable names above if your actual backend code uses different names.
+The frontend API configuration currently uses:
 
-## 🧪 Testing and Verification
+```text
+http://localhost:5000/api
+```
 
-The major application workflows were tested during development.
-
-| Test Case | Result |
-|---|---|
-| Add a new application | Passed |
-| View application details | Passed |
-| Edit application details | Passed |
-| Delete an application | Passed |
-| Search applications | Passed |
-| Filter applications | Passed |
-| Dashboard statistics | Passed |
-| Recent applications | Passed |
-| Recruitment status tracking | Passed |
-| MongoDB data integration | Verified |
+Make sure the backend is running before using the application.
 
 ## 📸 Application Screenshots
 
@@ -247,54 +159,85 @@ Screenshots of the completed application are included below.
 
 ### 1. Dashboard
 
-<img width="959" height="453" alt="image" src="https://github.com/user-attachments/assets/675d9e62-5c75-4bce-95b4-a268cad8f83b" />
-
+<img width="959" height="453" alt="Dashboard" src="https://github.com/user-attachments/assets/675d9e62-5c75-4bce-95b4-a268cad8f83b" />
 
 ### 2. Applications List
 
-<img width="959" height="451" alt="image" src="https://github.com/user-attachments/assets/7aa9d2fc-530d-4d3d-a87e-27e2394ac987" />
-
+<img width="959" height="451" alt="Applications List" src="https://github.com/user-attachments/assets/7aa9d2fc-530d-4d3d-a87e-27e2394ac987" />
 
 ### 3. Add Application
 
-<img width="951" height="452" alt="image" src="https://github.com/user-attachments/assets/21ca0ea9-5c61-4e56-8e23-c8b1d3d933b6" />
-
+<img width="951" height="452" alt="Add Application" src="https://github.com/user-attachments/assets/21ca0ea9-5c61-4e56-8e23-c8b1d3d933b6" />
 
 ### 4. Application Details
 
-<img width="950" height="449" alt="image" src="https://github.com/user-attachments/assets/7737a08a-51ce-4169-bc9c-c6e09bba672d" />
-
+<img width="950" height="449" alt="Application Details" src="https://github.com/user-attachments/assets/7737a08a-51ce-4169-bc9c-c6e09bba672d" />
 
 ### 5. Edit Application
 
-<img width="949" height="451" alt="image" src="https://github.com/user-attachments/assets/5a17b28f-60b5-4cf3-8569-5703fd226ad2" />
-
+<img width="949" height="451" alt="Edit Application" src="https://github.com/user-attachments/assets/5a17b28f-60b5-4cf3-8569-5703fd226ad2" />
 
 ### 6. Search and Filtering
 
-<img width="957" height="449" alt="image" src="https://github.com/user-attachments/assets/c001637d-7fae-480f-b5e0-5c35ec7b481c" />
+<img width="957" height="449" alt="Search and Filtering" src="https://github.com/user-attachments/assets/c001637d-7fae-480f-b5e0-5c35ec7b481c" />
+
+## 🧪 Testing and Verification
+
+The following application workflows were manually checked during development:
+
+| Workflow | Verification |
+|---|---|
+| Add a job application | Verified |
+| View application details | Verified |
+| Edit application information | Verified |
+| Delete an application | Verified |
+| Search applications | Verified |
+| Filter applications | Verified |
+| Dashboard statistics | Verified |
+| Interview tracking | Verified |
+| MongoDB data persistence | Verified |
+
+These are manual workflow checks, not a claim that automated unit or integration test suites were executed.
+
+## 🤖 AI-Assisted Development Using Code0
+
+Code0, a VS Code AI coding assistant, was used to support the review and understanding of the CareerTrack implementation.
+
+The following activities were completed using Code0:
+
+### Activity 1 – Project Architecture Analysis
+
+**How Code0 helped:**
+- Analysed the frontend and backend project structures.
+- Explained the responsibilities of the main folders and files.
+- Described how React, Express, Node.js, and MongoDB interact.
+- Explained the application's overall data flow.
+
+**Independent verification:**
+- Reviewed the project structure and implementation in VS Code.
+- Checked the main frontend and backend files against the analysis.
+
+**Outcome:**
+- Improved understanding of the application architecture and separation of responsibilities.
+
+### Activity 2 – Backend API Analysis
+
+**How Code0 helped:**
+- Reviewed Express server configuration and API routes.
+- Analysed application CRUD controller operations.
+- Examined dashboard statistics and database interactions.
+- Identified potential improvements involving validation, error handling, and API security.
+
+**Independent verification:**
+- Reviewed the backend routes, controllers, and Mongoose model.
+- Compared the suggested improvements with the existing implementation.
+
+**Outcome:**
+- Gained a clearer understanding of backend API operations and identified areas for future improvement.
+
+*Note: Code0 was used for post-development analysis and review. The original application implementation was not generated by Code0.*
 
 
 
 
-## 🚀 Future Enhancements
-
-- User authentication and authorization.
-- Interview scheduling and reminders.
-- Email notifications for interview updates.
-- Advanced application analytics.
-- Resume and document management.
-
-## 👨‍💻 Developer
-
-**Krishna Chivukula**
-
-GitHub: https://github.com/Krishna3334
-
-## 📂 Repository
-
-GitHub Repository: https://github.com/Krishna3334/CareerTrack
-
----
-
-**CareerTrack – Simplifying Job Application Management for Students.**
+**CareerTrack – Organize applications. Track progress. Manage your career journey.**
