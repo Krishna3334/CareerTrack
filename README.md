@@ -159,27 +159,33 @@ Screenshots of the completed application are included below.
 
 ### 1. Dashboard
 
-<img width="959" height="453" alt="Dashboard" src="https://github.com/user-attachments/assets/675d9e62-5c75-4bce-95b4-a268cad8f83b" />
+<img width="959" height="453" alt="image" src="https://github.com/user-attachments/assets/675d9e62-5c75-4bce-95b4-a268cad8f83b" />
+
 
 ### 2. Applications List
 
-<img width="959" height="451" alt="Applications List" src="https://github.com/user-attachments/assets/7aa9d2fc-530d-4d3d-a87e-27e2394ac987" />
+<img width="959" height="451" alt="image" src="https://github.com/user-attachments/assets/7aa9d2fc-530d-4d3d-a87e-27e2394ac987" />
+
 
 ### 3. Add Application
 
-<img width="951" height="452" alt="Add Application" src="https://github.com/user-attachments/assets/21ca0ea9-5c61-4e56-8e23-c8b1d3d933b6" />
+<img width="951" height="452" alt="image" src="https://github.com/user-attachments/assets/21ca0ea9-5c61-4e56-8e23-c8b1d3d933b6" />
+
 
 ### 4. Application Details
 
-<img width="950" height="449" alt="Application Details" src="https://github.com/user-attachments/assets/7737a08a-51ce-4169-bc9c-c6e09bba672d" />
+<img width="950" height="449" alt="image" src="https://github.com/user-attachments/assets/7737a08a-51ce-4169-bc9c-c6e09bba672d" />
+
 
 ### 5. Edit Application
 
-<img width="949" height="451" alt="Edit Application" src="https://github.com/user-attachments/assets/5a17b28f-60b5-4cf3-8569-5703fd226ad2" />
+<img width="949" height="451" alt="image" src="https://github.com/user-attachments/assets/5a17b28f-60b5-4cf3-8569-5703fd226ad2" />
+
 
 ### 6. Search and Filtering
 
-<img width="957" height="449" alt="Search and Filtering" src="https://github.com/user-attachments/assets/c001637d-7fae-480f-b5e0-5c35ec7b481c" />
+<img width="957" height="449" alt="image" src="https://github.com/user-attachments/assets/c001637d-7fae-480f-b5e0-5c35ec7b481c" />
+
 
 ## 🧪 Testing and Verification
 
