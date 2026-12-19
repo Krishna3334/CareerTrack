@@ -1,4 +1,4 @@
-# CareerTrack – Student Job Application Tracker
+# CareerTrack – Student Job Application Tracker 
 
 CareerTrack is a MERN Stack web application designed to help students manage and track their job and internship applications in one centralized platform.
 
